@@ -1,24 +1,7 @@
 (() => {
-  const primaryLinks = [
-    ['Home', '/'],
-    ['Trayectoria', '/trayectoria/'],
-    ['Prensa y difusión', '/prensa-y-difusion/'],
-    ['Las 4 Estaciones', '/las4estaciones/'],
-    ['Tango para el 3001', '/tangoparael3001/'],
-    ['Le Grand Tango', '/duo/'],
-    ['Dirección artística', '/direccion-artistica/']
-  ];
+  const primaryLinks = [["Inicio","/"],["La productora","/productora/"],["Producciones","/producciones/"],["Calendario","/programacion/"],["Música","/musica/"],["Universo Piazzolla","/universo-piazzolla/"],["Galería","/registro-historico/"],["Prensa","/prensa-y-difusion/"],["Contacto","/contacto/"],["EN","/en/"]];
 
-  const menus = {
-    '/trayectoria/': {
-      label: 'Trayectoria',
-      links: [
-        ['Trayectoria artística', '/trayectoria/'],
-        ['Registro histórico', '/registro-historico/']
-      ]
-    },
-
-  };
+  const menus = {};
 
   const normalizePath = (href) => {
     try {
