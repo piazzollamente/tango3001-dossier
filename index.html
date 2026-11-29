@@ -56,7 +56,45 @@
   #inicio .hero-slogan{font-size:clamp(24px,6.5vw,34px)}
   #inicio .hero-trajectory{font-size:14px}
 }
-</style></head>
+
+/* Manifiesto tipográfico: tres recorridos asíncronos y énfasis de dos puntos. */
+.kinetic-manifesto{background:#cfe2f8;color:#131015;overflow:hidden;padding:clamp(20px,3.4vw,48px) 0 14px;border-block:1px solid #7c103426}
+.km-lines{display:grid;gap:clamp(6px,1.3vw,16px)}
+.km-row{overflow-x:auto;scrollbar-width:thin;min-width:0}
+.km-track{display:flex;width:max-content;align-items:center}
+.km-group{display:flex;align-items:center;justify-content:space-around;flex:none;min-width:100vw;gap:clamp(22px,4vw,64px);padding:7px clamp(22px,4vw,64px) 7px 0}
+.km-cell{display:flex;align-items:center;justify-content:center;flex:none;padding:4px 2px;min-width:0}
+.km-word{display:block;white-space:nowrap;line-height:1;transform-origin:center;transition:transform .32s ease,text-shadow .32s ease;--km-scale:1}
+.km-word.is-highlighted{transform:scale(var(--km-scale));text-shadow:0 0 .55px currentColor}
+.km-word.serif{font-family:'Instrument Serif',Georgia,serif;font-weight:400;letter-spacing:-.025em}
+.km-word.sans,.km-word.signature{font-family:'Instrument Sans',Arial,sans-serif;font-weight:600}
+.km-word.heavy,.km-word.block{font-family:'Barlow Condensed','Instrument Sans',Arial,sans-serif;font-weight:700;font-style:italic;letter-spacing:-.025em}
+.km-word.italic{font-style:italic}
+.km-word.ink{color:#131015}
+.km-word.wine{color:#7c1034}
+.km-word.red{color:#a61625}
+.km-word.paper{color:#f5f1eb}
+.km-word.violet-block{background:#50577b;padding:8px 16px}
+.km-word.large{font-size:clamp(39px,6.5vw,104px)}
+.km-word.xl{font-size:clamp(54px,9vw,142px)}
+.km-word.small{font-size:clamp(21px,3.05vw,46px)}
+.km-word.signature{font-size:clamp(16px,2.1vw,31px);letter-spacing:.12em}
+.km-word.block{color:#f5f1eb;background:#b71927;padding:12px 18px;white-space:normal;max-width:14ch;line-height:1.02}
+.km-row-1{border-bottom:1px solid #7c10342b}
+.km-row-3{border-top:1px solid #7c10342b}
+.kinetic-manifesto.is-running .km-row{overflow:hidden}
+.kinetic-manifesto.is-running .km-track{animation:km-scroll var(--km-duration) linear infinite;animation-delay:var(--km-delay);animation-direction:var(--km-direction,normal)}
+.km-row-1{--km-duration:34s;--km-delay:-7s}
+.km-row-2{--km-duration:43s;--km-delay:-19s;--km-direction:reverse}
+.km-row-3{--km-duration:39s;--km-delay:-12s}
+@keyframes km-scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.kinetic-manifesto.is-paused .km-track{animation-play-state:paused}
+.km-controls{display:flex;justify-content:flex-end;padding:8px clamp(18px,4vw,60px) 0}
+#km-pause{background:transparent;color:#7c1034;border:0;border-bottom:1px solid currentColor;padding:5px 0;font:500 11px 'Instrument Sans',Arial,sans-serif;cursor:pointer}
+#km-pause[hidden]{display:none}
+@media(max-width:600px){.km-word.block{padding:8px 11px}.km-word.violet-block{padding:5px 10px}.km-group{gap:24px;padding-right:24px}.km-controls{padding-top:5px}}
+@media(prefers-reduced-motion:reduce){.kinetic-manifesto.is-running .km-row{overflow-x:auto}.kinetic-manifesto.is-running .km-track{animation:none}.km-word{transition:none}.km-group[aria-hidden="true"]{display:none}}
+</style><link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@1,700&display=swap" rel="stylesheet"></head>
 <body>
   <a class="skip-link" href="#contenido">Saltar al contenido</a>
   <nav class="nav unified-nav" id="nav" aria-label="Navegación principal">
@@ -110,6 +148,14 @@
           <img src="/assets/grupo-bn-20261007.webp" width="1600" height="1066" loading="lazy" alt="Retrato oficial en blanco y negro del ensamble Piazzollamente®">
         </figure>
       </div>
+    </section>
+
+    <!-- Manifiesto cinético inspirado en la gráfica editorial de Piazzollamente. -->
+    <section class="kinetic-manifesto" id="manifiesto" aria-label="Manifiesto artístico de Piazzollamente">
+      <div class="km-lines"><div class="km-row km-row-1"><div class="km-track"><div class="km-group"><span class="km-cell"><span class="km-word heavy ink large" data-km-key="0">TANGO</span></span><span class="km-cell"><span class="km-word serif red large" data-km-key="1">TRAGEDIA</span></span><span class="km-cell"><span class="km-word sans wine small" data-km-key="2">quilombo</span></span><span class="km-cell"><span class="km-word block small" data-km-key="3">Defender una convicción artística propia</span></span></div></div></div>
+<div class="km-row km-row-2"><div class="km-track"><div class="km-group"><span class="km-cell"><span class="km-word serif ink large" data-km-key="0">Hacer</span></span><span class="km-cell"><span class="km-word heavy ink xl" data-km-key="1">tango</span></span><span class="km-cell"><span class="km-word heavy ink large" data-km-key="2">para escuchar,</span></span><span class="km-cell"><span class="km-word serif ink large" data-km-key="3">no para bailar</span></span></div></div></div>
+<div class="km-row km-row-3"><div class="km-track"><div class="km-group"><span class="km-cell"><span class="km-word serif ink large" data-km-key="0">comedia</span></span><span class="km-cell"><span class="km-word heavy red large" data-km-key="1">TRAGEDIA</span></span><span class="km-cell"><span class="km-word serif italic paper violet-block large" data-km-key="2">Quilombo</span></span><span class="km-cell"><span class="km-word block small" data-km-key="3">Llevar un tango nuevo al mundo</span></span><span class="km-cell"><span class="km-word signature wine small" data-km-key="4">PIAZZOLLAMENTE®</span></span></div></div></div></div>
+      <div class="km-controls"><button type="button" id="km-pause" aria-pressed="false" hidden>Pausar movimiento</button></div>
     </section>
 
     <!-- Bloque de espectáculos conservado para una futura reutilización; no se muestra en Inicio. -->
@@ -226,5 +272,14 @@
       nav.querySelectorAll('a').forEach(link => link.addEventListener('click', close));
     })();
   </script>
-</body>
+<script>
+(()=>{const root=document.getElementById('manifiesto'),button=document.getElementById('km-pause');if(!root||!button)return;
+const motion=matchMedia('(prefers-reduced-motion: reduce)');const rows=Array.from(root.querySelectorAll('.km-row'));let paused=false;let timers=[];
+rows.forEach(row=>{const track=row.querySelector('.km-track'),group=track.querySelector('.km-group');const clone=group.cloneNode(true);clone.setAttribute('aria-hidden','true');track.appendChild(clone)});
+const clear=()=>{timers.forEach(clearTimeout);timers=[];root.querySelectorAll('.is-highlighted').forEach(x=>x.classList.remove('is-highlighted'))};
+const schedule=(row)=>{const tick=()=>{if(paused||motion.matches)return;const original=row.querySelector('.km-group');const words=Array.from(original.querySelectorAll('.km-word'));const chosen=words[Math.floor(Math.random()*words.length)];const key=chosen.dataset.kmKey;row.querySelectorAll('.is-highlighted').forEach(x=>x.classList.remove('is-highlighted'));row.querySelectorAll('.km-word').forEach(x=>{if(x.dataset.kmKey===key){const size=parseFloat(getComputedStyle(x).fontSize);if(size>0){x.style.setProperty('--km-scale',String((size+8/3)/size));x.classList.add('is-highlighted')}}});timers.push(setTimeout(tick,1500+Math.random()*2800))};timers.push(setTimeout(tick,400+Math.random()*1800))};
+const sync=()=>{clear();root.classList.toggle('is-running',!motion.matches);root.classList.toggle('is-paused',paused);button.hidden=motion.matches;button.textContent=paused?'Reanudar movimiento':'Pausar movimiento';button.setAttribute('aria-pressed',String(paused));if(!paused&&!motion.matches)rows.forEach(schedule)};
+button.addEventListener('click',()=>{paused=!paused;sync()});motion.addEventListener?.('change',sync);sync();
+})();
+</script></body>
 </html>
