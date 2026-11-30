@@ -1,0 +1,48 @@
+Universo Piazzolla — integración de 12 publicaciones
+Fecha: 29 de noviembre de 2026
+Rama: rediseno-institucional-2026
+
+Origen y conservación
+La clonación no contiene objetos inalcanzables recuperables con git fsck.
+Sin los SHA, no fue posible identificar los blobs sueltos del servidor.
+Se utilizaron los originales de Google Drive, carpeta:
+https://drive.google.com/drive/folders/1vqjbnbQUr8ec1CL3D90811AVak3Y3TR_
+El guion bajo final forma parte del identificador.
+
+Exactamente 12 PNG y 12 SHA-256 distintos. Los nombres, bytes y dimensiones
+se conservaron. Los archivos pasan PIL.Image.verify(). Los tamaños coinciden
+con Drive y cada SHA-256 coincide con una segunda descarga del original.
+inventory.json contiene el orden, nombres, dimensiones, bytes, SHA-256 y origen.
+Once imágenes: 1080 x 1920. Michelangelo 70: 1080 x 1440.
+
+Orden editorial
+Se mantuvo la secuencia 01-estaciones-urbanas a 11-resumen-primaveras-musicales.
+01_michelangelo_70.png también trae el prefijo 01. Ante esa ambigüedad,
+se incorporó al final, como publicación 12, sin renombrar el original.
+El archivo 06 conserva el sufijo original «borrador», según el alcance solicitado.
+No se localizaron URL verificables de las publicaciones originales.
+No se añadieron enlaces supuestos; publication_url es null en el inventario.
+
+Verificación en Google Chrome mediante Playwright
+1440 x 1000: 3 columnas. 820 x 1180: 2 columnas.
+390 x 844 y 320 x 740: 1 columna.
+En los cuatro tamaños: 12 imágenes cargadas, sin recortes ni deformación,
+loading=lazy, 12 enlaces de imagen con HTTP 200 y cero errores JavaScript.
+Las 12 imágenes abren en el lector en los cuatro tamaños.
+El botón Tamaño original muestra 1080 px de ancho y permite desplazamiento
+dentro del lector. Ajustar a pantalla restaura la vista completa.
+Escape y Cerrar funcionan; el foco vuelve al enlace que abrió la imagen.
+Sin desbordamiento horizontal del documento en galería ni al ampliar.
+Sin JavaScript, los enlaces abren directamente los PNG originales.
+Menú móvil existente verificado sin modificar su código.
+Capturas revisadas visualmente en escritorio, tablet y móvil.
+
+Alcance
+Comparación literal con la versión base: navegación, cabecera, introducción
+editorial y pie de página intactos. CSS y JS nuevos exclusivos de la galería.
+Sin cambios en inicio, otras secciones, navegación global ni rama principal.
+Sin merge ni publicación en producción.
+
+Evidencias de la sesión
+C:/Users/valen/Documents/ChatGPT/universo-piazzolla-entrega/
+Contiene capturas completas, cabeceras, ampliaciones y verificaciones.json.
