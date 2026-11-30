@@ -1,0 +1,7 @@
+Publicación en producción, 29 de noviembre de 2026
+
+Integración limitada a Universo Piazzolla sobre main c9107cceb3b8ffbd2fc39f81d18c5e152141fc4a.
+Se conservan la cabecera, navegación, introducción y Seguir explorando actuales.
+Se conservan los dos enlaces originales asociados en producción a Destruir el tango y Libertango.
+Se incorporan los 12 PNG originales del inventario, la cuadrícula 3/2/1 y el lector ampliado verificado.
+Sin cambios en inicio ni otras secciones.
